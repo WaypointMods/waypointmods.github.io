@@ -5610,6 +5610,234 @@
     "method": "private",
     "checked": "2026-12-30"
   },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Atmospheric.Optics-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WgLq",
+    "size": 10422,
+    "updatedAt": "2026-12-31T16:12:26Z",
+    "sha256": "81272ec54c4aee22223f5dd3cd75a2d138ec06938faa42e01e6db1af726f1347",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/CommunityShaders-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WgHr",
+    "size": 78774230,
+    "updatedAt": "2026-12-31T16:12:25Z",
+    "sha256": "c8c91a8e872f31ec4a5636958bbe1f8caae5037d2831c4e729982a9ad73f49e4",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "vt": {
+      "malicious": 0,
+      "suspicious": 0
+    },
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/CommunityShaders_AIO-2026-12-31T15-20Z.7z": {
+    "assetId": "RA_kwDOJCbeQ846WgMr",
+    "size": 91960044,
+    "updatedAt": "2026-12-31T16:13:06Z",
+    "sha256": "45d88c7906ef7ffd7a14e56870176581dd5b7d5fc8dae073f1ed1953e04477b0",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Effects11-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WgGa",
+    "size": 15012,
+    "updatedAt": "2026-12-31T16:12:22Z",
+    "sha256": "5a88c48f2788f9879ad2a47ed04bf2e238ed1f9f917034c217f1769ccd854795",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Exponential.Height.Fog-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WgF1",
+    "size": 18604,
+    "updatedAt": "2026-12-31T16:12:21Z",
+    "sha256": "706cc103e3788e7b66a2d988dc84ac0eb9839d03e32bbb1baf50a6302bcd77b8",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Grass.Optimizations-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WgFK",
+    "size": 7744,
+    "updatedAt": "2026-12-31T16:12:20Z",
+    "sha256": "cc7d0c939bd935b71dd5097685144559d6229812bd7415d66ebcb39a2557d4bd",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/HDR.Display-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WgDj",
+    "size": 5551,
+    "updatedAt": "2026-12-31T16:12:19Z",
+    "sha256": "3f8f94af2a423c6a865e3293eeb849d6be5ccb4390152758482fb72c9f16d351",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Hair.Specular-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WgD-",
+    "size": 167514,
+    "updatedAt": "2026-12-31T16:12:20Z",
+    "sha256": "fef3bb42ea18e8af3125334cb0313a5a1dc49152a7f3457cf4c8386748fa1368",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Physical.Sky-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WfuH",
+    "size": 10643233,
+    "updatedAt": "2026-12-31T16:12:18Z",
+    "sha256": "da306f1bdf8197812cbdf649548076e796c4d5017509691afc6713e481111eb6",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Post.Processing-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846Wfrg",
+    "size": 1111688,
+    "updatedAt": "2026-12-31T16:12:01Z",
+    "sha256": "667ed298b474dab05938e0f1d5887686325481fdc90284611939f00c4edb54ce",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Procedural.Aurora-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846Wfpo",
+    "size": 11661,
+    "updatedAt": "2026-12-31T16:12:00Z",
+    "sha256": "d64f86e81d0c8ac53e91f2d357b879b924defc9f85d309af36f14ff4d0dd7152",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Screen.Space.GI-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WfoW",
+    "size": 2669959,
+    "updatedAt": "2026-12-31T16:11:59Z",
+    "sha256": "c30d060b5efcaabcff760b8aa55a0e1bef8686bb4fbe0330973ef3d7151fb9a3",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Skin-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WfjM",
+    "size": 1318387,
+    "updatedAt": "2026-12-31T16:11:58Z",
+    "sha256": "bd6715616ef490df9febddc753b89808e297bab32b11418346a79289f809a434",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "vt": {
+      "malicious": 0,
+      "suspicious": 0
+    },
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Skylighting-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846Wfh8",
+    "size": 7610,
+    "updatedAt": "2026-12-31T16:11:54Z",
+    "sha256": "fc69a4a5792f03f1b99855aee3cd649eabc73409281f44c9e8369f37b5d73b1c",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Terrain.Blending-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846Wfg0",
+    "size": 1672,
+    "updatedAt": "2026-12-31T16:11:53Z",
+    "sha256": "c9cecb872d08cddc27be3661e75aba62a1b8d22a07b0edbb331c290bb6117e95",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Terrain.Helper-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846Wff2",
+    "size": 950,
+    "updatedAt": "2026-12-31T16:11:53Z",
+    "sha256": "1ee1ea4670427f7ae24f950742937199adf867818258521bb867f5267a6506d8",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Terrain.Variation-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846Wfe7",
+    "size": 5062,
+    "updatedAt": "2026-12-31T16:11:52Z",
+    "sha256": "9dfefde6e25c6a4d2ef8d08c913a0a3f6489def60a6e52f18d6967c8f66fe54a",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Tree.Wind-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846Wfd2",
+    "size": 2795,
+    "updatedAt": "2026-12-31T16:11:51Z",
+    "sha256": "b38e73c3966b8013f95e2550019ff0fba606baf11e17de8fcafb94a2d71fae1e",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Upscaling-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WfZD",
+    "size": 57985545,
+    "updatedAt": "2026-12-31T16:11:50Z",
+    "sha256": "64dff654ae7f4c4ed6c4cdd7daa2b5b9d282db955301bdddf7b686568f1c39ef",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
+  "community-shaders/skyrim-community-shaders@v2.2.3/Wetness.Effects-2026-12-31T15-20Z.zip": {
+    "assetId": "RA_kwDOJCbeQ846WfXv",
+    "size": 14642,
+    "updatedAt": "2026-12-31T16:11:47Z",
+    "sha256": "8feb8f363755009cbb6b20c4a0759f7b2fae77c3360f8bebf7dbe097efc33437",
+    "status": "clean",
+    "firstSeen": "2026-12-31",
+    "clamav": "clean",
+    "method": "private",
+    "checked": "2026-12-31"
+  },
   "eargsm/Fellowship@v1.4.0/Fellowship.1.4.0.7z": {
     "assetId": 762392334,
     "size": 4175254,
